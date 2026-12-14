@@ -1,10 +1,10 @@
 # The Hebrew Bible in English
 
-A word-by-word and verse-by-verse rendering of the Hebrew Bible (the Tanakh) into English, made by the Selah project.
+This is the Hebrew Bible (the Tanakh) in English, word by word and verse by verse. The Selah project made it.
 
 ## What is in this repository
 
-One file for each verse, `<book>/<chapter>/<verse>.json`, in one folder for each book.
+Every verse has its own file, `<book>/<chapter>/<verse>.json`. Each book has its own folder.
 
 `manifest.edn` describes the rendering. `PROVENANCE.md` says how it was made. `NOTES.md` lists the verses corrected by hand.
 
@@ -24,11 +24,11 @@ Psalm 23:1, with the record fields left out:
 
 ## How to read it
 
-The four-letter Name of God is written as the Hebrew text points it: Yehwah, Yehowah, Yehwih or Yehowih. No title is put in its place.
+We write the four-letter Name of God the way the Hebrew text points it: Yehwah, Yehowah, Yehwih or Yehowih. We do not put a title like "the LORD" in its place.
 
 Elohim, El, Eloah, Shaddai and Adonai are written as they are in the Hebrew.
 
-Angle brackets ⟨like this⟩ mark words that are not in the Hebrew. They were added so the English reads: is, are, articles and connecting words.
+Words in angle brackets ⟨like this⟩ are not in the Hebrew. We added them so the English reads properly: is, are, articles and connecting words.
 
 ⟨את⟩ marks each place the Hebrew writes את as the sign of the direct object or as the word for "with".
 
@@ -44,12 +44,12 @@ Open Scriptures does not endorse this work.
 
 ## License
 
-This rendering is licensed under CC BY-SA 4.0: see [LICENSE.md](LICENSE.md).
+You can use this under CC BY-SA 4.0. The terms are in [LICENSE.md](LICENSE.md).
 
 ## Corrections
 
-To report an error, open an issue or a pull request in this repository: https://github.com/selah-project/selah-en. [CONTRIBUTING.md](CONTRIBUTING.md) says what to include.
+If you find a mistake, open an issue or a pull request here: https://github.com/selah-project/selah-en. [CONTRIBUTING.md](CONTRIBUTING.md) says what to include.
 
 ## On s33k3r.com
 
-Read this rendering beside the Hebrew at https://s33k3r.com. All the languages: https://s33k3r.com/learn/languages/index
+You can read this next to the Hebrew at https://s33k3r.com. The other languages are listed at https://s33k3r.com/learn/languages/index
