@@ -24,7 +24,7 @@ Psalm 23:1, with the record fields left out:
 
 ## How to read it
 
-We write the four-letter Name of God the way the Hebrew text points it: Yehwah, Yehowah, Yehwih or Yehowih. We do not put a title like "the LORD" in its place.
+We transliterate the four-letter Name of God the way the Hebrew text points it: Yehwah, Yehowah, Yehwih or Yehowih, and once Yahwah (Psalm 144:15). We do not put a title like "the LORD" in its place.
 
 Elohim, El, Eloah, Shaddai and Adonai are written as they are in the Hebrew.
 

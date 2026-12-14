@@ -15,9 +15,10 @@ Every verse was rendered from its own Hebrew, word by word and then as a flowing
 rules (the translation discipline, in the Selah repository). The rules that govern every verse:
 
 1. **The Hebrew comes first.** The English is a window onto it; where the two part, the Hebrew is right.
-2. **The Name stays the Name.** יהוה is written **YHWH** in every place — never a title, never a vowelled
-   form. Elohim, El, Eloah, Shaddai, Adonai stand as themselves; in the Aramaic of Daniel and Ezra,
-   Elah and Mare.
+2. **The Name is transliterated as the Hebrew points it.** יהוה is written Yehwah, Yehowah, Yehwih or
+   Yehowih, and once Yahwah (Psalm 144:15), by the vowels of the UXLC 2.5 text at that place. We do not put
+   a title in its place. Until 2026-12-14 this rendering wrote YHWH. Elohim, El, Eloah, Shaddai and Adonai
+   are written as they are in the Hebrew; in the Aramaic of Daniel and Ezra, Elah and Mare.
 3. **Every את is shown.** The word את — the marker of the definite object (Strong's H853), and the
    preposition 'with' (H854, with its compound מֵאֵת 'from') — is written **⟨את⟩**, exactly once for each
    time it stands in the Hebrew, in the word row and in the flowing verse alike.

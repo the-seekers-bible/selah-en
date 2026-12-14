@@ -28,6 +28,8 @@ any verse can see whether it was machine-rendered, hand-rendered, or ruled, and 
 
 - **The Name** (2026-07-22): YHWH in every place; 'Lord GOD' → 'Lord YHWH' in 92 verses where an
   English convention had leaked in.
+- **The Name, as pointed** (2026-12-14): YHWH is replaced in every place by the Name as the UXLC 2.5 text
+  points it: Yehwah, Yehowah, Yehwih, Yehowih, and Yahwah once (Psalm 144:15).
 - **The Aramaic register** (2026-07-23): Elah across the Aramaic of Daniel and Ezra; Mare at Dan 2:47
   and 5:23.
 - **Every את is shown** (2026-07-22) — the object marker and the preposition 'with' alike, the
