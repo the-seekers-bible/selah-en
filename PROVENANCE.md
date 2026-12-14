@@ -39,8 +39,6 @@ Each verse file names the model that wrote it (`"model"`) and when (`"timestamp"
 | GLM-5.1 (z.ai) | 283 | May 2026 |
 | by hand (Claude, opus-4.8) | 162 | July 2026 — the hard verses, read from the Hebrew |
 
-Ruled by Scott. Rendered and repaired by Claude, the shovel. Assayed by Codex.
-
 ## The passes
 
 The rendering was made in passes, each kept as a tag in this repository so any two can be compared:
