@@ -52,4 +52,4 @@ If you find a mistake, open an issue or a pull request here: https://github.com/
 
 ## On s33k3r.com
 
-You can read this next to the Hebrew at https://s33k3r.com. The other languages are listed at https://s33k3r.com/learn/languages/index
+You can read this rendering with the Hebrew at https://s33k3r.com, token by token, interlinear or in parallel. The other languages are listed at https://s33k3r.com/learn/languages/index
