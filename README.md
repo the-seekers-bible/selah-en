@@ -28,7 +28,7 @@ We transliterate the four-letter Name of God the way the Hebrew text points it: 
 
 Elohim, El, Eloah, Shaddai and Adonai are written as they are in the Hebrew.
 
-We keep some Hebrew words in transliteration, such as chesed, nefesh and Sheol.
+We keep some Hebrew words in transliteration, such as chesed, nefesh, torah, Sheol and mashiach.
 
 Words in angle brackets ⟨like this⟩ are not in the Hebrew. We added them so the English reads properly: is, are, articles and connecting words.
 
