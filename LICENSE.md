@@ -25,5 +25,3 @@ The Hebrew text, lemmas and morphology: Original work of the Open Scriptures Heb
 The text of the WLC is in the [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/). Lemma and morphology data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Changes: the Hebrew word in each token row is written without its points and accents; the glosses and the verse renderings are new work of the Selah project, made with the OSHB lemma and morphology as input; some token rows carry the OSHB lemma in a `lemma` field.
-
-Open Scriptures does not endorse this work.

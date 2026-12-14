@@ -40,8 +40,6 @@ The text of the WLC is in the [Public Domain](https://creativecommons.org/public
 
 Changes: the Hebrew word in each token row is written without its points and accents; the glosses and the verse renderings are new work of the Selah project, made with the OSHB lemma and morphology as input; some token rows carry the OSHB lemma in a `lemma` field.
 
-Open Scriptures does not endorse this work.
-
 ## License
 
 You can use this under CC BY-SA 4.0. The terms are in [LICENSE.md](LICENSE.md).
