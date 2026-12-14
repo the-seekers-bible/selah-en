@@ -1,73 +1,38 @@
-# The Hebrew Scriptures — an English Rendering
+# The Hebrew Bible in English
 
-A verse-by-verse rendering of the Hebrew Bible, kept close to the letters.
+A word-by-word and verse-by-verse rendering of the Hebrew Bible (the Tanakh) into English, made by the Selah project.
 
-## The Hebrew comes first
+## What is in this repository
 
-This rendering exists to bring you toward the Hebrew, not to stand in
-for it. The Hebrew — its consonants, its vowel points, its cantillation
-— is the thing being read; the English beneath is a window, not a
-replacement. Where the two seem to part, the Hebrew is right.
+One file for each verse, `<book>/<chapter>/<verse>.json`, in one folder for each book.
 
-## The Name
+`manifest.edn` describes the rendering. `PROVENANCE.md` says how it was made. `NOTES.md` lists the verses corrected by hand.
 
-Where the four-letter Name of God stands in the text, we write **YHWH**
-— the consonants as they are, without substituting a title or a
-vowelled form. The Name is left as the Name, in every place, so you
-always know where it sits on the page.
+Each verse file has the reference (`book`, `chapter`, `verse`, `ref`), the whole verse in English (`translation`), and a row for each Hebrew word (`tokens`): the Hebrew word (`surface`) and its English gloss (`gloss`). `model` and `timestamp` record which model wrote the verse and when.
 
-## The aleph-tav — ⟨את⟩
+Some rows also have `lemma`, the OSHB lemma of the word.
 
-You will see **⟨את⟩** kept in the English. In Hebrew, אֵת is a small
-word that marks the definite direct object — it points at the thing
-being acted upon and has no English equivalent, so most translations
-drop it in silence. We keep it visible, in brackets, because it is part
-of the sentence's structure, and we would rather show you it is there
-than quietly remove it.
+An ⟨את⟩ row may have `marks`: the words the את points to.
 
-## Words in ⟨brackets⟩
+Psalm 23:1, with the record fields left out:
 
-Angle brackets ⟨like this⟩ mark words that are **not in the Hebrew** but
-are needed for the English to stand — the "is," the "are," the articles
-and connectives Hebrew leaves unspoken. Rather than blend them in
-invisibly, we bracket them, so the Hebrew's own words are always
-distinct from the ones English asks for.
+```json
+{"translation":"A psalm of David: Yehwah ⟨is⟩ my shepherd, I shall not lack.","tokens":[{"surface":"מזמור","gloss":"A psalm"},{"surface":"לדוד","gloss":"of David"},{"surface":"יהוה","gloss":"Yehwah"},{"surface":"רעי","gloss":"my shepherd"},{"surface":"לא","gloss":"not"},{"surface":"אחסר","gloss":"I shall lack"}]}
+```
 
-## Names and titles
+יהוה is the four-letter Name. ⟨is⟩ is a word English needs that the Hebrew does not write.
 
-Where the Hebrew uses its own words for God — **Elohim**, **El**,
-**Shaddai**, **Adonai** — we keep them as they stand rather than
-flattening them all to "God." Each carries its own weight, and keeping
-them lets you see which one the text actually used.
+## How to read it
 
-## Each verse in its own light
+The four-letter Name of God is written as the Hebrew text points it: Yehwah, Yehowah, Yehwih or Yehowih. No title is put in its place.
 
-Every verse is rendered for what it says where it stands — read as the
-strict monotheism of the Hebrew, one God — without importing later
-doctrine or reading the end of the story back into its beginning. The
-aim is to let the words mean what they mean, in place.
+Elohim, El, Eloah, Shaddai and Adonai are written as they are in the Hebrew.
 
-## The shape of the text
+Angle brackets ⟨like this⟩ mark words that are not in the Hebrew. They were added so the English reads: is, are, articles and connecting words.
 
-One file per verse: the verse itself, and a word-by-word rendering
-aligned to the Hebrew, so each Hebrew word can be read against its
-English.
+⟨את⟩ marks each place the Hebrew writes את as the sign of the direct object or as the word for "with".
 
-## Contribute a correction
-
-Readers, Hebrew students, translators, and native English speakers are welcome
-to help improve this rendering. Read [CONTRIBUTING.md](CONTRIBUTING.md) before
-opening an issue or pull request. A useful report names the verse and token,
-quotes the current and proposed wording, and explains the Hebrew or English
-reason for the change.
-
-## Selah
-
-- The languages of Selah — every chair, native name and status: https://s33k3r.com/learn/languages/index
-- How the renderings are made — the process, the discipline, the receipts: https://s33k3r.com/learn/data-sources/selah-renderings
-- The source text is OSHB / WLC 4.20: https://s33k3r.com/learn/data-sources/oshb-wlc
-
-## Attribution
+## The Hebrew text
 
 The Hebrew text, lemmas and morphology: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (editors Daniel Owens and David Troidl).
 
@@ -77,4 +42,14 @@ Changes: the Hebrew word in each token row is written without its points and acc
 
 Open Scriptures does not endorse this work.
 
-This work is licensed under CC BY-SA 4.0: see [LICENSE.md](LICENSE.md).
+## License
+
+This rendering is licensed under CC BY-SA 4.0: see [LICENSE.md](LICENSE.md).
+
+## Corrections
+
+To report an error, open an issue or a pull request in this repository: https://github.com/selah-project/selah-en. [CONTRIBUTING.md](CONTRIBUTING.md) says what to include.
+
+## On s33k3r.com
+
+Read this rendering beside the Hebrew at https://s33k3r.com. All the languages: https://s33k3r.com/learn/languages/index
