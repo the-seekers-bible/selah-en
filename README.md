@@ -53,12 +53,6 @@ One file per verse: the verse itself, and a word-by-word rendering
 aligned to the Hebrew, so each Hebrew word can be read against its
 English.
 
-## Support Selah
-
-This rendering remains open under CC BY-SA 4.0. If it serves you and you want
-to help carry its translation, correction, publication, and continued work,
-visit [s33k3r.com/learn/support](https://s33k3r.com/learn/support).
-
 ## Contribute a correction
 
 Readers, Hebrew students, translators, and native English speakers are welcome
@@ -71,4 +65,16 @@ reason for the change.
 
 - The languages of Selah — every chair, native name and status: https://s33k3r.com/learn/languages/index
 - How the renderings are made — the process, the discipline, the receipts: https://s33k3r.com/learn/data-sources/selah-renderings
-- The source text — OSHB / WLC 4.20, the record every rendering stands on: https://s33k3r.com/learn/data-sources/oshb-wlc
+- The source text is OSHB / WLC 4.20: https://s33k3r.com/learn/data-sources/oshb-wlc
+
+## Attribution
+
+The Hebrew text, lemmas and morphology: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb (editors Daniel Owens and David Troidl).
+
+The text of the WLC is in the [Public Domain](https://creativecommons.org/publicdomain/mark/1.0/). Lemma and morphology data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Changes: the Hebrew word in each token row is written without its points and accents; the glosses and the verse renderings are new work of the Selah project, made with the OSHB lemma and morphology as input; some token rows carry the OSHB lemma in a `lemma` field.
+
+Open Scriptures does not endorse this work.
+
+This work is licensed under CC BY-SA 4.0: see [LICENSE.md](LICENSE.md).
